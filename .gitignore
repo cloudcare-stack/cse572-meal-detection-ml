@@ -1,0 +1,4 @@
+data/
+*.pkl
+Result.csv
+__pycache__/
